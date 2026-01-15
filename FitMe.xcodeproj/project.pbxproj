@@ -1,0 +1,621 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		23AB4A852ED61769009B1E39 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23AB4A842ED61765009B1E39 /* ProfileView.swift */; };
+		23D22CC82ED8D0FB00030BE3 /* FoodDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D22CC72ED8D0F700030BE3 /* FoodDetailView.swift */; };
+		23D22CCA2ED919C600030BE3 /* ManualAddFoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D22CC92ED919BF00030BE3 /* ManualAddFoodView.swift */; };
+		23D756532ECE857F00F19949 /* CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D756522ECE857F00F19949 /* CoreDataManager.swift */; };
+		23D756552ECE87F300F19949 /* APIHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D756542ECE87E600F19949 /* APIHandler.swift */; };
+		23D756572ECE9EB100F19949 /* FoodResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D756562ECE9EA300F19949 /* FoodResponse.swift */; };
+		23D7565B2ECEA20900F19949 /* FoodViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D7565A2ECEA1FD00F19949 /* FoodViewModel.swift */; };
+		23D7565D2ECFC12100F19949 /* FoodSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D7565C2ECFC11100F19949 /* FoodSearchView.swift */; };
+		23D7565F2ECFC3B600F19949 /* FoodResultCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D7565E2ECFC3AF00F19949 /* FoodResultCard.swift */; };
+		23D756612ECFC54D00F19949 /* FoodLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D756602ECFC54100F19949 /* FoodLogView.swift */; };
+		23D756652ECFFE6C00F19949 /* BarCodeScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D756642ECFFE6800F19949 /* BarCodeScannerView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		23D756322ECE7F8100F19949 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 23D756152ECE7F7E00F19949 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 23D7561C2ECE7F7E00F19949;
+			remoteInfo = FitMe;
+		};
+		23D7563C2ECE7F8100F19949 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 23D756152ECE7F7E00F19949 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 23D7561C2ECE7F7E00F19949;
+			remoteInfo = FitMe;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		23AB4A842ED61765009B1E39 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		23D22CC72ED8D0F700030BE3 /* FoodDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodDetailView.swift; sourceTree = "<group>"; };
+		23D22CC92ED919BF00030BE3 /* ManualAddFoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualAddFoodView.swift; sourceTree = "<group>"; };
+		23D7561D2ECE7F7E00F19949 /* FitMe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitMe.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		23D756312ECE7F8100F19949 /* FitMeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FitMeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		23D7563B2ECE7F8100F19949 /* FitMeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FitMeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		23D756522ECE857F00F19949 /* CoreDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataManager.swift; sourceTree = "<group>"; };
+		23D756542ECE87E600F19949 /* APIHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIHandler.swift; sourceTree = "<group>"; };
+		23D756562ECE9EA300F19949 /* FoodResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodResponse.swift; sourceTree = "<group>"; };
+		23D7565A2ECEA1FD00F19949 /* FoodViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodViewModel.swift; sourceTree = "<group>"; };
+		23D7565C2ECFC11100F19949 /* FoodSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodSearchView.swift; sourceTree = "<group>"; };
+		23D7565E2ECFC3AF00F19949 /* FoodResultCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodResultCard.swift; sourceTree = "<group>"; };
+		23D756602ECFC54100F19949 /* FoodLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodLogView.swift; sourceTree = "<group>"; };
+		23D756642ECFFE6800F19949 /* BarCodeScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarCodeScannerView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		23D756432ECE7F8100F19949 /* Exceptions for "FitMe" folder in "FitMe" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 23D7561C2ECE7F7E00F19949 /* FitMe */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		23D7561F2ECE7F7E00F19949 /* FitMe */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				23D756432ECE7F8100F19949 /* Exceptions for "FitMe" folder in "FitMe" target */,
+			);
+			path = FitMe;
+			sourceTree = "<group>";
+		};
+		23D756342ECE7F8100F19949 /* FitMeTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FitMeTests;
+			sourceTree = "<group>";
+		};
+		23D7563E2ECE7F8100F19949 /* FitMeUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FitMeUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		23D7561A2ECE7F7E00F19949 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23D7562E2ECE7F8100F19949 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23D756382ECE7F8100F19949 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		23D756142ECE7F7E00F19949 = {
+			isa = PBXGroup;
+			children = (
+				23D756522ECE857F00F19949 /* CoreDataManager.swift */,
+				23D7565A2ECEA1FD00F19949 /* FoodViewModel.swift */,
+				23D756562ECE9EA300F19949 /* FoodResponse.swift */,
+				23AB4A842ED61765009B1E39 /* ProfileView.swift */,
+				23D7565C2ECFC11100F19949 /* FoodSearchView.swift */,
+				23D22CC92ED919BF00030BE3 /* ManualAddFoodView.swift */,
+				23D22CC72ED8D0F700030BE3 /* FoodDetailView.swift */,
+				23D756642ECFFE6800F19949 /* BarCodeScannerView.swift */,
+				23D7565E2ECFC3AF00F19949 /* FoodResultCard.swift */,
+				23D756602ECFC54100F19949 /* FoodLogView.swift */,
+				23D756542ECE87E600F19949 /* APIHandler.swift */,
+				23D7561F2ECE7F7E00F19949 /* FitMe */,
+				23D756342ECE7F8100F19949 /* FitMeTests */,
+				23D7563E2ECE7F8100F19949 /* FitMeUITests */,
+				23D7561E2ECE7F7E00F19949 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		23D7561E2ECE7F7E00F19949 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				23D7561D2ECE7F7E00F19949 /* FitMe.app */,
+				23D756312ECE7F8100F19949 /* FitMeTests.xctest */,
+				23D7563B2ECE7F8100F19949 /* FitMeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		23D7561C2ECE7F7E00F19949 /* FitMe */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23D756442ECE7F8100F19949 /* Build configuration list for PBXNativeTarget "FitMe" */;
+			buildPhases = (
+				23D756192ECE7F7E00F19949 /* Sources */,
+				23D7561A2ECE7F7E00F19949 /* Frameworks */,
+				23D7561B2ECE7F7E00F19949 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				23D7561F2ECE7F7E00F19949 /* FitMe */,
+			);
+			name = FitMe;
+			packageProductDependencies = (
+			);
+			productName = FitMe;
+			productReference = 23D7561D2ECE7F7E00F19949 /* FitMe.app */;
+			productType = "com.apple.product-type.application";
+		};
+		23D756302ECE7F8100F19949 /* FitMeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23D756492ECE7F8100F19949 /* Build configuration list for PBXNativeTarget "FitMeTests" */;
+			buildPhases = (
+				23D7562D2ECE7F8100F19949 /* Sources */,
+				23D7562E2ECE7F8100F19949 /* Frameworks */,
+				23D7562F2ECE7F8100F19949 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				23D756332ECE7F8100F19949 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				23D756342ECE7F8100F19949 /* FitMeTests */,
+			);
+			name = FitMeTests;
+			packageProductDependencies = (
+			);
+			productName = FitMeTests;
+			productReference = 23D756312ECE7F8100F19949 /* FitMeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		23D7563A2ECE7F8100F19949 /* FitMeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23D7564C2ECE7F8100F19949 /* Build configuration list for PBXNativeTarget "FitMeUITests" */;
+			buildPhases = (
+				23D756372ECE7F8100F19949 /* Sources */,
+				23D756382ECE7F8100F19949 /* Frameworks */,
+				23D756392ECE7F8100F19949 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				23D7563D2ECE7F8100F19949 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				23D7563E2ECE7F8100F19949 /* FitMeUITests */,
+			);
+			name = FitMeUITests;
+			packageProductDependencies = (
+			);
+			productName = FitMeUITests;
+			productReference = 23D7563B2ECE7F8100F19949 /* FitMeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		23D756152ECE7F7E00F19949 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					23D7561C2ECE7F7E00F19949 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					23D756302ECE7F8100F19949 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 23D7561C2ECE7F7E00F19949;
+					};
+					23D7563A2ECE7F8100F19949 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 23D7561C2ECE7F7E00F19949;
+					};
+				};
+			};
+			buildConfigurationList = 23D756182ECE7F7E00F19949 /* Build configuration list for PBXProject "FitMe" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 23D756142ECE7F7E00F19949;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 23D7561E2ECE7F7E00F19949 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				23D7561C2ECE7F7E00F19949 /* FitMe */,
+				23D756302ECE7F8100F19949 /* FitMeTests */,
+				23D7563A2ECE7F8100F19949 /* FitMeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		23D7561B2ECE7F7E00F19949 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23D7562F2ECE7F8100F19949 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23D756392ECE7F8100F19949 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		23D756192ECE7F7E00F19949 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				23D756552ECE87F300F19949 /* APIHandler.swift in Sources */,
+				23D756612ECFC54D00F19949 /* FoodLogView.swift in Sources */,
+				23D7565F2ECFC3B600F19949 /* FoodResultCard.swift in Sources */,
+				23D756652ECFFE6C00F19949 /* BarCodeScannerView.swift in Sources */,
+				23D756532ECE857F00F19949 /* CoreDataManager.swift in Sources */,
+				23D756572ECE9EB100F19949 /* FoodResponse.swift in Sources */,
+				23D7565B2ECEA20900F19949 /* FoodViewModel.swift in Sources */,
+				23D22CCA2ED919C600030BE3 /* ManualAddFoodView.swift in Sources */,
+				23AB4A852ED61769009B1E39 /* ProfileView.swift in Sources */,
+				23D7565D2ECFC12100F19949 /* FoodSearchView.swift in Sources */,
+				23D22CC82ED8D0FB00030BE3 /* FoodDetailView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23D7562D2ECE7F8100F19949 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23D756372ECE7F8100F19949 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		23D756332ECE7F8100F19949 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 23D7561C2ECE7F7E00F19949 /* FitMe */;
+			targetProxy = 23D756322ECE7F8100F19949 /* PBXContainerItemProxy */;
+		};
+		23D7563D2ECE7F8100F19949 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 23D7561C2ECE7F7E00F19949 /* FitMe */;
+			targetProxy = 23D7563C2ECE7F8100F19949 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		23D756452ECE7F8100F19949 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FitMe/FitMe.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 925V38N5HZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FitMe/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jeighk.FitMeApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		23D756462ECE7F8100F19949 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FitMe/FitMe.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 925V38N5HZ;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FitMe/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jeighk.FitMeApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		23D756472ECE7F8100F19949 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		23D756482ECE7F8100F19949 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		23D7564A2ECE7F8100F19949 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = macintaus.ios.FitMeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FitMe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FitMe";
+			};
+			name = Debug;
+		};
+		23D7564B2ECE7F8100F19949 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = macintaus.ios.FitMeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FitMe.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FitMe";
+			};
+			name = Release;
+		};
+		23D7564D2ECE7F8100F19949 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = macintaus.ios.FitMeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FitMe;
+			};
+			name = Debug;
+		};
+		23D7564E2ECE7F8100F19949 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = macintaus.ios.FitMeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FitMe;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		23D756182ECE7F7E00F19949 /* Build configuration list for PBXProject "FitMe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23D756472ECE7F8100F19949 /* Debug */,
+				23D756482ECE7F8100F19949 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23D756442ECE7F8100F19949 /* Build configuration list for PBXNativeTarget "FitMe" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23D756452ECE7F8100F19949 /* Debug */,
+				23D756462ECE7F8100F19949 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23D756492ECE7F8100F19949 /* Build configuration list for PBXNativeTarget "FitMeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23D7564A2ECE7F8100F19949 /* Debug */,
+				23D7564B2ECE7F8100F19949 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		23D7564C2ECE7F8100F19949 /* Build configuration list for PBXNativeTarget "FitMeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23D7564D2ECE7F8100F19949 /* Debug */,
+				23D7564E2ECE7F8100F19949 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 23D756152ECE7F7E00F19949 /* Project object */;
+}
